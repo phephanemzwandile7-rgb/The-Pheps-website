@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIPC & Compliance - The Pheps Custom</title>
+  <link rel="stylesheet" href="services.css">
+</head>
+<body onload="window.scrollTo(0,0)">
+<header>
+  <div class="logo-container">
+    <a href="index.html"><img src="images/logo.png" alt="Company Logo" class="logo"></a>
+    <h1>The Pheps Creative Studio</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li class="dropdown">
+        <a href="#">Services &#x25BE;</a>
+        <ul class="dropdown-menu">
+          <li><a href="websites.html">Websites</a></li>
+          <li><a href="graphic-design.html">Graphic Design</a></li>
+          <li><a href="online-marketing.html">Online Marketing</a></li>
+          <li><a href="cipc.html">CIPC & Compliance</a></li>
+          <li><a href="bookkeeping.html">Bookkeeping</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="service-description">
+    <p>
+      We assist with all your business registration and compliance needs. From registering
+      a company, filing annual returns, to B-BBEE certification, we ensure your business
+      stays compliant with South African law.
+    </p>
+  </section>
+  
+  <!-- Packages Section -->
+  <section class="packages">
+    <h2>CIPC & Compliance Packages</h2>
+    <ul>
+      <li><strong>Company Registration</strong></li>
+      <li><strong>Annual Returns Filing</strong></li>
+      <li><strong>B-BBEE Certificate</strong></li>
+      <li><strong>Compliance Consultation</strong></li>
+      <li><strong>Monthly Compliance Retainer:</strong> Ongoing support to ensure your business remains compliant every month.</li>
+    </ul>
+  </section>
+
+  <!-- ===== REQUEST QUOTE FORM ===== -->
+  <section class="contact">
+    <h2>Request a Quote</h2>
+    <div class="contact-card">
+      <form class="contact-form">
+        <!-- Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <!-- Email -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <!-- Service Type -->
+        <label for="service-type">CIPC & Compliance Service</label>
+        <select id="service-type" name="service-type" required>
+          <option value="">-- Select a service --</option>
+          <option value="company-registration">Company Registration</option>
+          <option value="annual-returns">Annual Returns Filing</option>
+          <option value="bbbee-certificate">B-BBEE Certificate</option>
+          <option value="compliance-consultation">Compliance Consultation</option>
+          <option value="monthly-retainer">Monthly Compliance Retainer</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="service-type-other" name="service-type-other" placeholder="Please specify if Other" style="display:none; margin-top:10px;">
+
+        <!-- Retainer Option -->
+        <label for="retainer">Monthly Retainer</label>
+        <select id="retainer" name="retainer" required>
+          <option value="">-- Select an option --</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="retainer-other" name="retainer-other" placeholder="Please specify if Other" style="display:none; margin-top:10px;">
+
+        <!-- Project Details -->
+        <label for="details">Project Details</label>
+        <textarea id="details" name="details" placeholder="Briefly describe your project" required></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Request Quote</button>
+      </form>
+    </div>
+  </section>
+  <!-- ===== END REQUEST QUOTE FORM ===== -->
+
+</main>
+
+<footer>
+  <p>&copy; 2025 The Pheps Creative Studios. All Rights Reserved.</p>
+  <div class="footer-links">
+    <a href="index.html#about">About</a> |
+    <a href="index.html#services">Services</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="index.html#privacy">Privacy Policy</a>
+  </div>
+</footer>
+
+<script>
+  // Show/hide "Other" text inputs dynamically
+  document.getElementById('service-type').addEventListener('change', function() {
+    document.getElementById('service-type-other').style.display = this.value === 'other' ? 'block' : 'none';
+  });
+
+  document.getElementById('retainer').addEventListener('change', function() {
+    document.getElementById('retainer-other').style.display = this.value === 'other' ? 'block' : 'none';
+  });
+</script>
+</body>
+</html>

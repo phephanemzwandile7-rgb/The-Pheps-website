@@ -1,0 +1,345 @@
+/* ===== RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #fff;
+  background: #000;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #000;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 40px;
+  height: auto;
+  margin-right: 15px;
+}
+
+header h1 {
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: orange;
+}
+
+/* ===== DROPDOWN MENU ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: #000;
+  padding: 10px 0;
+  min-width: 220px;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  z-index: 1000;
+}
+
+.dropdown-menu li {
+  padding: 10px 20px;
+}
+
+.dropdown-menu li a {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  color: orange;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown-menu:hover {
+  display: block;
+}
+
+/* ===== SERVICE CONTENT ===== */
+.service-description {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px 40px 20px;
+}
+
+.service-description p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.packages {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.packages h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  position: relative;
+  display: inline-block;
+}
+
+.packages h2::after {
+  content: '';
+  display: block;
+  width: 50%;
+  height: 4px;
+  background: orange;
+  margin: 10px auto 0;
+}
+
+.packages ul {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+}
+
+.packages ul li {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 15px;
+  position: relative;
+  padding-left: 0;
+}
+
+.packages ul li::before {
+  content: "•";
+  color: orange;
+  display: inline-block;
+  width: 1em;
+  margin-right: 10px;
+}
+
+/* ===== CONTACT SECTION ===== */
+.contact {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  display: inline-block;
+  position: relative;
+}
+
+.contact h2::after {
+  content: '';
+  display: block;
+  width: 50%;
+  height: 4px;
+  background: orange;
+  margin: 10px auto 0;
+}
+
+.contact-card {
+  background: #222;
+  color: #fff;
+  padding: 60px 50px;
+  border-radius: 25px;
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 45px rgba(0,0,0,0.7);
+}
+
+.contact-form label {
+  display: block;
+  text-align: left;
+  margin-bottom: 10px;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 16px 14px;
+  margin-bottom: 25px;
+  border: none;
+  border-radius: 12px;
+  background: #111;
+  color: #fff;
+  font-size: 1rem;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus,
+.contact-form select:focus {
+  background: #333;
+  outline: none;
+  transform: scale(1.02);
+}
+
+.contact-form select {
+  height: 55px;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg fill='white' height='24' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3Cpath d='M0 0h24v24H0z' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+.contact-form textarea {
+  min-height: 220px;
+}
+
+.contact-form button {
+  background: orange;
+  color: #000;
+  border: none;
+  padding: 16px 0;
+  width: 100%;
+  font-weight: bold;
+  font-size: 1.2rem;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #ff6600;
+  transform: scale(1.05);
+}
+
+.contact-info {
+  margin-top: 30px;
+  font-size: 1.1rem;
+  color: #fff;
+  text-align: center;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #ffa500;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  padding: 20px 20px;
+  margin-top: 40px;
+}
+
+footer p {
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+.footer-links {
+  font-size: 0.85rem;
+}
+
+.footer-links a {
+  color: orange;
+  text-decoration: none;
+  font-size: 0.85rem;
+  margin: 0 8px;
+  font-weight: 600;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.footer-links a:hover {
+  color: #ff6600;
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 992px) {
+  nav ul { gap: 20px; }
+}
+
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: 15px; padding: 15px 20px; }
+  nav ul { flex-direction: column; align-items: center; gap: 15px; }
+  .contact-card { width: 90%; padding: 40px 30px; }
+}
+
+@media (max-width: 480px) {
+  .service-description p,
+  .packages ul li,
+  .contact-info p {
+    font-size: 1rem;
+  }
+
+  .packages h2,
+  .contact h2 {
+    font-size: 1.8rem;
+  }
+}

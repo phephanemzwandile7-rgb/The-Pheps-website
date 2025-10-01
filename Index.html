@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Pheps Creative Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="images/logo.png" alt="Company Logo" class="logo">
+      </a>
+      <h1>The Pheps Creative Studio</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li class="dropdown">
+          <a href="#">Services &#x25BE;</a>
+          <ul class="dropdown-menu">
+            <li><a href="websites.html">Websites</a></li>
+            <li><a href="graphic-design.html">Graphic Design</a></li>
+            <li><a href="online-marketing.html">Online Marketing</a></li>
+            <li><a href="cipc.html">CIPC & Compliance Services</a></li>
+            <li><a href="bookkeeping.html">Bookkeeping</a></li>
+          </ul>
+        </li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <video id="video1" autoplay muted playsinline></video>
+    <video id="video2" autoplay muted playsinline></video>
+    <div class="hero-overlay">
+      <h2 class="tagline">
+        <span class="word word1">Create.</span>
+        <span class="word word2">Inspire.</span>
+        <span class="word word3">Transform.</span>
+      </h2>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At The Pheps Creative Studio, creativity meets purpose. We are a passionate team dedicated to helping individuals, businesses, and organisations bring their ideas to life through thoughtful design and digital solutions. Our mission is simple — to create visuals and platforms that not only look good but also serve real impact.
+    </p>
+    <p>
+      We believe that every brand has a story worth telling. Whether through stunning websites, unique graphic designs, or simple creative solutions, we make sure your story is told in a way that connects with people. At The Pheps, creativity is not just a service: it’s an experience.
+    </p>
+  </section>
+
+
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-card">
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your Name" required>
+
+        <label for="service">Service Required</label>
+        <select id="service" name="service" required>
+          <option value="">-- Select a Service --</option>
+          <option value="websites">Websites</option>
+          <option value="graphic-design">Graphic Design</option>
+          <option value="online-marketing">Online Marketing</option>
+          <option value="cipc-compliance">CIPC & Compliance Services</option>
+          <option value="bookkeeping">Bookkeeping</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Your message..." required></textarea>
+
+        <button type="submit">Send</button>
+
+        <div class="contact-info">
+          <h3>Or Call Us</h3>
+          <p>📞 +27 11 234 5678</p>
+          <p>📞 +27 82 345 6789</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 The Pheps Creative Studios. All Rights Reserved.</p>
+    <div class="footer-links">
+      <a href="#about">About</a> |
+      <a href="#services">Services</a> |
+      <a href="#contact">Contact</a> |
+      <a href="#privacy">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <!-- Smooth Video Loop Script -->
+  <script>
+    const v1 = document.getElementById('video1');
+    const v2 = document.getElementById('video2');
+
+    v1.src = "images/hero2.mp4";
+    v2.src = "images/hero2.mp4";
+
+    v1.style.opacity = 1;
+    v2.style.opacity = 0;
+
+    v1.play();
+    v2.play();
+
+    v1.addEventListener('timeupdate', () => {
+      if(v1.currentTime >= v1.duration - 0.1) {
+        v2.style.opacity = 1;
+        v1.style.opacity = 0;
+        v1.currentTime = 0;
+      }
+    });
+
+    v2.addEventListener('timeupdate', () => {
+      if(v2.currentTime >= v2.duration - 0.1) {
+        v1.style.opacity = 1;
+        v2.style.opacity = 0;
+        v2.currentTime = 0;
+      }
+    });
+  </script>
+</body>
+</html>

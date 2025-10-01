@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Marketing - The Pheps Custom</title>
+  <link rel="stylesheet" href="services.css">
+</head>
+<body onload="window.scrollTo(0,0)">
+<header>
+  <div class="logo-container">
+    <a href="index.html"><img src="images/logo.png" alt="Company Logo" class="logo"></a>
+    <h1>The Pheps Creative Studio</h1>
+  </div>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li class="dropdown">
+        <a href="#">Services &#x25BE;</a>
+        <ul class="dropdown-menu">
+          <li><a href="websites.html">Websites</a></li>
+          <li><a href="graphic-design.html">Graphic Design</a></li>
+          <li><a href="online-marketing.html">Online Marketing</a></li>
+          <li><a href="cipc.html">CIPC & Compliance</a></li>
+          <li><a href="bookkeeping.html">Bookkeeping</a></li>
+        </ul>
+      </li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="service-description">
+    <p>
+      Grow your online presence with our digital marketing services. We create campaigns
+      tailored to your audience, including social media, email marketing, and paid ads.
+    </p>
+  </section>
+  
+  <!-- Packages Section -->
+  <section class="packages">
+    <h2>Online Marketing Packages</h2>
+    <ul>
+      <li><strong>Social Media Management</strong></li>
+      <li><strong>Email Marketing</strong></li>
+      <li><strong>Paid Ads (Google/Facebook)</strong></li>
+      <li><strong>Content Marketing</strong></li>
+      <li><strong>Monthly Marketing Retainer:</strong> Ongoing support to manage and optimize your marketing campaigns every month.</li>
+    </ul>
+  </section>
+
+  <!-- ===== REQUEST QUOTE FORM ===== -->
+  <section class="contact">
+    <h2>Request a Quote</h2>
+    <div class="contact-card">
+      <form class="contact-form">
+        <!-- Name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+        <!-- Email -->
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+        <!-- Marketing Service Type -->
+        <label for="marketing-type">Marketing Service Type</label>
+        <select id="marketing-type" name="marketing-type" required>
+          <option value="">-- Select a service type --</option>
+          <option value="social-media">Social Media Management</option>
+          <option value="email-marketing">Email Marketing</option>
+          <option value="paid-ads">Paid Ads (Google/Facebook)</option>
+          <option value="content-marketing">Content Marketing</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="marketing-type-other" name="marketing-type-other" placeholder="Please specify if Other" style="display:none; margin-top:10px;">
+
+        <!-- Monthly Retainer -->
+        <label for="retainer">Monthly Marketing Retainer</label>
+        <select id="retainer" name="retainer" required>
+          <option value="">-- Select an option --</option>
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="retainer-other" name="retainer-other" placeholder="Please specify if Other" style="display:none; margin-top:10px;">
+
+        <!-- Additional Services -->
+        <label for="additional-services">Additional Services</label>
+        <select id="additional-services" name="additional-services" required>
+          <option value="">-- Select an additional service --</option>
+          <option value="seo">SEO Optimization</option>
+          <option value="analytics">Analytics & Reporting</option>
+          <option value="campaign-management">Campaign Management</option>
+          <option value="other">Other</option>
+        </select>
+        <input type="text" id="additional-services-other" name="additional-services-other" placeholder="Please specify if Other" style="display:none; margin-top:10px;">
+
+        <!-- Project Details -->
+        <label for="details">Project Details</label>
+        <textarea id="details" name="details" placeholder="Briefly describe your project" required></textarea>
+
+        <!-- Submit -->
+        <button type="submit">Request Quote</button>
+      </form>
+    </div>
+  </section>
+  <!-- ===== END REQUEST QUOTE FORM ===== -->
+
+</main>
+
+<footer>
+  <p>&copy; 2025 The Pheps Creative Studios. All Rights Reserved.</p>
+  <div class="footer-links">
+    <a href="index.html#about">About</a> |
+    <a href="index.html#services">Services</a> |
+    <a href="index.html#contact">Contact</a> |
+    <a href="index.html#privacy">Privacy Policy</a>
+  </div>
+</footer>
+
+<script>
+  // Show/hide "Other" text inputs dynamically
+  document.getElementById('marketing-type').addEventListener('change', function() {
+    document.getElementById('marketing-type-other').style.display = this.value === 'other' ? 'block' : 'none';
+  });
+
+  document.getElementById('retainer').addEventListener('change', function() {
+    document.getElementById('retainer-other').style.display = this.value === 'other' ? 'block' : 'none';
+  });
+
+  document.getElementById('additional-services').addEventListener('change', function() {
+    document.getElementById('additional-services-other').style.display = this.value === 'other' ? 'block' : 'none';
+  });
+</script>
+</body>
+</html>
